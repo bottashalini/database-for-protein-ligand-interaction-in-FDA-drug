@@ -1,0 +1,15 @@
+create database details;
+use details;
+ create table dept(
+ id int primary key,
+ name varchar(10));
+ create table teacher(
+ id int primary key,
+ name varchar(10),
+ dept_id int,
+ foreign key (dept_id) references dept(id));
+ insert into dept values  (190, "chem"),
+ (191,"bio"),
+ (192,"pyschics");
+ insert into teacher values (190,"shalini",2001),(191,"nandini",2002),(192,"vijaya",2003);
+ select* from dept,teacher; 
